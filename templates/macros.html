@@ -1,0 +1,13 @@
+{# Macro para crear un campo de entrada numérico #}
+{% macro input_numero(nombre, etiqueta, valor='') %}
+<div class="form-group">
+    <label for="{{ nombre }}">{{ etiqueta }}:</label>
+    <input type="number" 
+           step="any" 
+           class="form-control" 
+           id="{{ nombre }}" 
+           name="{{ nombre }}" 
+           value="{{ valor }}" 
+           required>
+</div>
+{% endmacro %}
